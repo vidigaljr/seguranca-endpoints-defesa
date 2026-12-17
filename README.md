@@ -1,4 +1,4 @@
-Simulando-um-Malware-em-Python-e-Aprendendo-a-se-Proteger
+Simulando um Malware em Python e Aprendendo a se Proteger
 Simulando um Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger
 
 🛡️ Python Ransomware Simulation (Educational Project)
