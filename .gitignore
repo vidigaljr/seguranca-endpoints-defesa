@@ -1,0 +1,14 @@
+# Local secrets, keys, and captured data
+*.key
+.env
+log.txt
+LEIA ISSO.txt
+
+# Original local samples are intentionally excluded from the public repository
+KEYLOGGER/
+MALWARE/
+
+# Python environment and generated files
+.venv/
+__pycache__/
+*.py[cod]
